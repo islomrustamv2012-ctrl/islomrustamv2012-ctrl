@@ -1,16 +1,21 @@
-## Hi there 👋
+# Salom, men Islom! 👋
 
-<!--
-**islomrustamv2012-ctrl/islomrustamv2012-ctrl** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### 🚀 Men haqimda
+Men dasturlash olamida o'z yo'limni qurayotgan dasturchiman. Hozirda asosiy e'tiborimni JavaScript va algoritmlarni o'rganishga qaratganman. Har doim yangi texnologiyalar va qiziqarli loyihalar ustida ishlashga tayyorman!
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠 Men foydalanadigan texnologiyalar
+* Tillar: JavaScript (ES6+)
+* Asboblar: VS Code, Git, GitHub
+* Qiziqishlar: Web Development, Mantiqiy masalalar
+
+---
+
+### 📊 GitHub statistikasi
+![Islom's GitHub stats](https://github-readme-stats.vercel.app/api?username=begzodqodirov827-stack&show_icons=true&theme=tokyonight)
+
+---
+
+### 📫 Men bilan bog'lanish
+Loyiha bo'yicha takliflar yoki savollar bo'lsa, GitHub profilim orqali kuzatib boring yoki xabar qoldiring!
